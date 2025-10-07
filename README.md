@@ -1,3 +1,4 @@
+![img](https://hitscounter.dev/api/hit?url=https://github.com/oldsento/desktop-AI-tools-collection&label=&icon=eye&color=%2380cbc4&message=&style=flat&tz=UTC)
 1. AingDesk​，一键部署功能，简化复杂的模型安装过程，支持联网搜索，能通过百度、搜狗等搜索引擎获取实时信息，提升 AI 回答的准确性和时效性。AingDesk 提供模型共享功能，用户可以生成专属链接，将模型分享给他人使用，方便团队协作和知识共享。支持多语言界面。官网地址：https://www.aingdesk.com/zh/ Github仓库：https://github.com/aingdesk/AingDesk
 2. https://github.com/omnitool-ai/omnitool Omnitool是开源的AI桌面环境，为用户提供统一的交互界面，基于集成OpenAI、Stable Diffusion、Hugging Face等主流AI平台，可快速生成图像、翻译文本、创建音频等。
 3. https://github.com/alibaba-damo-academy/FunClip FunClip，开源、本地部署的自动化视频剪辑工具，
