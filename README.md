@@ -44,6 +44,5 @@
 43. https://github.com/AaronFeng753/Waifu2x-Extension-GUI
 44. https://github.com/DayBreak-u/chineseocr_lite
 45. https://github.com/imxcstar/Tinvo
-46. 
-
+46. https://remio.ai/ Remio，本地优先的 AI 记忆和个人知识库桌面应用，可解析文件、网页、录音、邮件、消息、图片和笔记，建立本地索引和向量，让用户和 Agent 更快检索个人上下文，减少反复扫描文件或把整份文档塞进提示词的 token 成本。
 
